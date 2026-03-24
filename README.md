@@ -16,3 +16,10 @@ gemini caption instagram "travel vlog"
 
 ## Goal
 To simplify content creation workflows by integrating AI-powered tools directly into the command line.
+
+def generate_script(topic):
+    return f"This is a sample script about {topic}. Stay consistent and keep improving."
+
+if __name__ == "__main__":
+    topic = input("Enter topic: ")
+    print(generate_script(topic))
